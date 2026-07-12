@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>True North Associates | Immigration & Visa Consultants</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',Arial,sans-serif;
+}
+
+
+html{
+scroll-behavior:smooth;
+}
+
+
+body{
+background:#f8fafc;
+color:#222;
+}
+
+
+
+/* HEADER */
+
+header{
+
+background:#061b3a;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:15px 7%;
+
+position:sticky;
+top:0;
+z-index:999;
+
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+}
+
+
+.logo img{
+
+height:75px;
+border-radius:10px;
+
+}
+
+
+
+nav a{
+
+color:white;
+text-decoration:none;
+
+margin:0 12px;
+
+font-weight:600;
+
+}
+
+
+nav a:hover{
+
+color:#d4af37;
+
+}
+
+
+
+/* HERO */
+
+
+.hero{
+
+height:90vh;
+
+background:
+
+linear-gradient(
+rgba(6,27,58,.75),
+rgba(6,27,58,.75)
+),
+
+url("officel1.jpg");
+
+
+background-size:cover;
+background-position:center;
+
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+
+color:white;
+
+}
+
+
+.hero h1{
+
+font-size:55px;
+
+margin-bottom:20px;
+
+}
+
+
+.hero p{
+
+font-size:22px;
+
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:35px;
+
+}
+
+
+
+.btn{
+
+background:#d4af37;
+
+color:#111;
+
+padding:15px 40px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+
+
+/* COMMON */
+
+
+.container{
+
+width:85%;
+
+margin:auto;
+
+padding:70px 0;
+
+}
+
+
+.title{
+
+text-align:center;
+
+font-size:38px;
+
+color:#061b3a;
+
+margin-bottom:40px;
+
+}
+
+
+
+/* ABOUT */
+
+
+.about p{
+
+font-size:18px;
+
+line-height:1.8;
+
+text-align:center;
+
+}
+
+
+
+/* CARDS */
+
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+
+
+.card{
+
+background:white;
+
+padding:35px 25px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+
+.card h3{
+
+color:#061b3a;
+
+margin-bottom:15px;
+
+font-size:22px;
+
+}
+
+
+
+/* GALLERY */
+
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+
+
+.gallery img{
+
+width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+box-shadow:0 10px 25px #ccc;
+
+transition:.3s;
+
+}
+
+
+.gallery img:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+/* CONTACT */
+
+
+.contact-box{
+
+background:white;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px #ddd;
+
+text-align:center;
+
+}
+
+
+
+.contact-box p{
+
+font-size:18px;
+
+margin:15px;
+
+}
+
+
+
+form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+
+margin-top:30px;
+
+}
+
+
+input,textarea{
+
+padding:15px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+font-size:16px;
+
+}
+
+
+button{
+
+background:#061b3a;
+
+color:white;
+
+border:none;
+
+padding:15px;
+
+border-radius:30px;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+
+
+
+/* WHATSAPP */
+
+
+.whatsapp{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+background:#25d366;
+
+color:white;
+
+width:65px;
+
+height:65px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:35px;
+
+text-decoration:none;
+
+z-index:999;
+
+}
+
+
+
+
+footer{
+
+background:#061b3a;
+
+color:white;
+
+text-align:center;
+
+padding:25px;
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+header{
+
+flex-direction:column;
+
+}
+
+
+nav{
+
+margin-top:15px;
+
+}
+
+
+.hero h1{
+
+font-size:35px;
+
+}
+
+
+.hero p{
+
+font-size:18px;
+
+}
+
+
+}
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+
+<div class="logo">
+
+<img src="logo.jpg" alt="True North Associates">
+
+</div>
+
+
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#services">Services</a>
+
+<a href="#countries">Countries</a>
+
+<a href="#gallery">Gallery</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+
+</header>
+
+
+
+
+
+
+<section class="hero" id="home">
+
+
+<div>
+
+
+<h1>Your Journey Begins Here</h1>
+
+
+<p>
+Professional Immigration, Study Visa, Work Permit,
+Tourist Visa & Permanent Residency Assistance
+</p>
+
+
+<a class="btn" href="#contact">
+Apply Now
+</a>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="about" id="about">
+
+<div class="container">
+
+
+<h2 class="title">
+About True North Associates
+</h2>
+
+
+<p>
+
+True North Associates is a trusted Immigration & Visa Consultancy
+based in Chandigarh. We provide transparent guidance for
+Canada, Australia, New Zealand, Dubai, Saudi Arabia,
+Luxembourg and Malta immigration services.
+
+</p>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section id="services">
+
+<div class="container">
+
+
+<h2 class="title">
+Our Services
+</h2>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>🎓 Study Visa</h3>
+
+<p>Complete overseas education guidance and application support.</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>💼 Work Permit</h3>
+
+<p>Professional assistance for international work opportunities.</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>✈ Tourist Visa</h3>
+
+<p>Reliable tourist visa documentation and guidance.</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>🛂 PR Assistance</h3>
+
+<p>Permanent Residency consultation and support.</p>
+
+</div>
+
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+
+
+<section id="countries">
+
+
+<div class="container">
+
+
+<h2 class="title">
+Countries We Serve
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+<h3>🇨🇦 Canada</h3>
+<p>Study Visa | Work Permit | PR</p>
+</div>
+
+
+<div class="card">
+<h3>🇦🇺 Australia</h3>
+<p>Student & Migration Services</p>
+</div>
+
+
+<div class="card">
+<h3>🇳🇿 New Zealand</h3>
+<p>Visa Assistance</p>
+</div>
+
+
+<div class="card">
+<h3>🇦🇪 Dubai</h3>
+<p>Employment Visa Support</p>
+</div>
+
+
+<div class="card">
+<h3>🇸🇦 Saudi Arabia</h3>
+<p>Work Visa Services</p>
+</div>
+
+
+<div class="card">
+<h3>🇱🇺 Luxembourg / 🇲🇹 Malta</h3>
+<p>European Immigration Support</p>
+</div>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="gallery">
+
+
+<div class="container">
+
+
+<h2 class="title">
+Our Office Gallery
+</h2>
+
+
+<div class="gallery">
+
+
+<img src="officel1.jpg">
+
+<img src="officel2.jpg">
+
+<img src="officel3.jpg">
+
+<img src="officel4.jpg">
+
+<img src="officel5.jpg">
+
+<img src="officel6.jpg">
+
+<img src="officell7.jpg">
+
+<img src="officel8.jpg">
+
+<img src="officell9.jpg">
+
+<img src="officel20.jpg">
+
+<img src="officel21.jpg">
+
+<img src="officel22.jpg">
+<img src="officel23.jpg">
+<img src="officel24.jpg">
+<img src="officel25.jpg">
+<img src="officel25.jpg">
+<img src="officel27.jpg">
+<img src="officel28.jpg">
+<img src="officel29.jpg">
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section id="contact">
+
+
+<div class="container">
+
+
+<h2 class="title">
+Contact Us
+</h2>
+
+
+<div class="contact-box">
+
+
+<p>📍 SCO No. 1096-1097, Second Floor, Sector 22-B, Chandigarh - 160022</p>
+
+
+<p>📞 +91 70092 81526</p>
+
+
+<p>📧 truenorthassociates5@gmail.com</p>
+
+
+
+<form>
+
+
+<input type="text" placeholder="Your Name">
+
+
+<input type="tel" placeholder="Phone Number">
+
+
+<input type="email" placeholder="Email">
+
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+
+<button>
+Send Enquiry
+</button>
+
+
+</form>
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<a class="whatsapp"
+href="https://wa.me/917009281526"
+target="_blank">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+
+
+<footer>
+
+© 2026 True North Associates | All Rights Reserved
+
+</footer>
+
+
+
+</body>
+
+</html>
